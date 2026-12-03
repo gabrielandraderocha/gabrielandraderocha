@@ -38,3 +38,4 @@ Também atuo na gestão de uma fábrica de embalagens de papelão, e é de lá q
 ## 📫 Contato
 
 - GitHub: [gabrielandraderocha](https://github.com/gabrielandraderocha)
+- Fiverr: [portifólio e serviços] https://br.fiverr.com/users/gabriel_aroc/portfolio
